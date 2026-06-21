@@ -1,0 +1,8 @@
+# Ignore personal/local configurations
+Microsoft.PowerShell_profile.local.ps1
+
+# Ignore downloaded modules
+Modules/
+
+# Ignore logs
+*.log
